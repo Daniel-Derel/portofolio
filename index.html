@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0b0d">
+    <meta name="description" content="Personal portfolio of a Student and Technology Enthusiast.">
+
+    <title>Daniel | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <canvas id="particles"></canvas>
+
+<!-- Welcome Animation -->
+<div class="welcome" id="welcome">
+    <div class="welcome-content">
+        <span class="welcome-logo">D.</span>
+        <h2>WELCOME TO MY WORLD</h2>
+        <p>Preparing your experience...</p>
+    </div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">DANIEL<span>.</span></a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#qa">Q&A</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button id="menuBtn" class="menu-btn">☰</button>
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="subtitle">WELCOME TO MY PERSONAL WEBSITE</p>
+
+        <h1>Hello, I'm <span>Daniel.</span></h1>
+
+        <h2>Student & Technology Enthusiast</h2>
+
+        <p class="hero-description">
+            Exploring technology, building ideas,
+            and creating something meaningful.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#about" class="btn">Explore More →</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+
+        <div class="clock-box">
+            <span>LOCAL TIME</span>
+            <h3 id="clock">00:00:00</h3>
+            <p id="date"></p>
+        </div>
+    </div>
+
+    <div class="profile-wrapper">
+        <div class="profile-glow"></div>
+        <img src="image/pp.jpeg" alt="Foto profil Daniel">
+        <span class="profile-label">PERSONAL PORTFOLIO</span>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <p class="subtitle">GET TO KNOW ME</p>
+    <h2>About <span>Me</span></h2>
+
+    <div class="about-content">
+        <p>
+            Halo! Saya Daniel, seorang pelajar yang memiliki
+            ketertarikan terhadap dunia teknologi, komputer,
+            jaringan, dan pengembangan website.
+
+            Saya senang mempelajari hal baru, mencoba ide kreatif,
+            serta mengembangkan kemampuan di bidang teknologi.
+        </p>
+    </div>
+
+    <div class="info-grid">
+        <div class="info-card">
+            <span>01</span>
+            <h3>Technology</h3>
+            <p>Exploring the digital world.</p>
+        </div>
+
+        <div class="info-card">
+            <span>02</span>
+            <h3>Creativity</h3>
+            <p>Turning ideas into reality.</p>
+        </div>
+
+        <div class="info-card">
+            <span>03</span>
+            <h3>Learning</h3>
+            <p>Growing through experience.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <p class="subtitle">MY EXPERTISE</p>
+    <h2>My <span>Skills</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <span>01</span>
+            <h3>HTML</h3>
+            <p>Website structure and development.</p>
+        </div>
+
+        <div class="card">
+            <span>02</span>
+            <h3>CSS</h3>
+            <p>Website styling and responsive design.</p>
+        </div>
+
+        <div class="card">
+            <span>03</span>
+            <h3>JavaScript</h3>
+            <p>Interactive website development.</p>
+        </div>
+
+        <div class="card">
+            <span>04</span>
+            <h3>Networking</h3>
+            <p>Computer networks and infrastructure.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <p class="subtitle">MY CREATIONS</p>
+    <h2>My <span>Projects</span></h2>
+
+    <div class="cards">
+        <div class="card project-card" data-project="portfolio">
+            <span>PROJECT 01</span>
+            <h3>Personal Portfolio</h3>
+            <p>A personal website built using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="card project-card" data-project="network">
+            <span>PROJECT 02</span>
+            <h3>Network Architecture</h3>
+            <p>Computer network design and security architecture.</p>
+        </div>
+
+        <div class="card project-card" data-project="webdev">
+            <span>PROJECT 03</span>
+            <h3>Web Development</h3>
+            <p>Creative experiments in website development.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div class="project-modal" id="projectModal">
+
+    <div class="modal-content">
+        <img id="modalimage" src="" alt="project preview">
+
+        <button class="modal-close" id="modalClose">
+            &times;
+        </button>
+
+        <span id="modalNumber">PROJECT 01</span>
+
+        <h2 id="modalTitle">Personal Portfolio</h2>
+
+        <p id="modalDescription">
+            Project description goes here.
+        </p>
+
+        <div class="modal-tech" id="modalTech">
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Q&A -->
+<section id="qa" class="section">
+    <p class="subtitle">LET'S KNOW EACH OTHER</p>
+    <h2>Interactive <span>Q&A</span></h2>
+
+    <div class="qa-container">
+        <details>
+            <summary>Who am I?</summary>
+            <p>Saya Daniel, seorang pelajar yang tertarik dengan teknologi.</p>
+        </details>
+
+        <details>
+            <summary>What are my interests?</summary>
+            <p>Komputer, jaringan, desain, dan pengembangan website.</p>
+        </details>
+
+        <details>
+            <summary>What am I learning?</summary>
+            <p>Saya sedang mengembangkan kemampuan di bidang teknologi.</p>
+        </details>
+
+        <details>
+            <summary>What is my goal?</summary>
+            <p>Terus belajar dan menghasilkan karya yang bermanfaat.</p>
+        </details>
+    </div>
+</section>
+
+<!-- MINI QUIZ -->
+<section id="quiz" class="section">
+    <p class="subtitle">LET'S PLAY</p>
+    <h2>How Well Do You <span>Know Me?</span></h2>
+
+    <div class="quiz-box">
+        <h3 id="question">Apa bidang yang saya minati?</h3>
+
+        <div id="answers" class="answer-list">
+            <button class="answer">Teknologi</button>
+            <button class="answer">Olahraga</button>
+            <button class="answer">Memasak</button>
+        </div>
+
+        <p id="quizResult">Pilih jawabanmu!</p>
+        <button id="nextQuestion" class="btn" hidden>
+            Next Question →
+        </button>
+    </div>
+</section>
+
+<!-- MUSIC -->
+<section id="music" class="section">
+    <p class="subtitle">ENJOY THE MOMENT</p>
+    <h2>Music <span>Player</span></h2>
+
+    <div class="music-box">
+        <div class="music-icon">♫</div>
+        <h3>My Playlist</h3>
+        <p>Relax and enjoy the atmosphere.</p>
+
+        <audio id="audio" src="assets/music.mp3" preload="none"></audio>
+
+        <button id="musicBtn" class="btn">▶ Play Music</button>
+        <p id="musicStatus">Music is currently paused.</p>
+    </div>
+</section>
+
+<!-- VISITOR -->
+<section class="section">
+    <div class="visitor-box">
+        <p class="subtitle">THANK YOU FOR VISITING</p>
+        <h2>Your Visit</h2>
+        <p>Browser visits recorded on this device:</p>
+        <h3 id="visitorCount">0</h3>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <p class="subtitle">GET IN TOUCH</p>
+    <h2>Let's <span>Connect</span></h2>
+
+    <p class="contact-description">
+        Thank you for exploring my personal website.
+        Feel free to connect with me!
+    </p>
+
+    <a href="mailto:emailkamu@example.com" class="btn">
+        Send Me an Email →
+    </a>
+</section>
+
+</main>
+
+<!-- CHATBOT -->
+<div class="chat-widget">
+    <button id="chatToggle" class="chat-toggle">✦</button>
+
+    <div class="chat-box" id="chatBox">
+        <div class="chat-header">
+            <h3>Daniel's Assistant</h3>
+            <button id="chatClose">×</button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <p class="bot-message">
+                Halo! Ada yang ingin kamu ketahui tentang Daniel?
+            </p>
+        </div>
+
+        <form id="chatForm">
+            <input id="chatInput" type="text"
+                placeholder="Tulis pertanyaan..." required>
+            <button type="submit">➤</button>
+        </form>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>DANIEL<span>.</span></h3>
+    <p>Designed with creativity and passion.</p>
+    <p>© 2026 Daniel. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
