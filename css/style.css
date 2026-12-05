@@ -957,3 +957,11 @@ html, body {
     opacity: 1;
     transform: translateY(0);
 }
+
+
+/* ABOUT SECTION ALIGNMENT */
+.about > .subtitle,
+.about > h2,
+.about-content {
+    text-align: center;
+}
