@@ -966,9 +966,7 @@ html, body {
     text-align: center;
 }
 
-
-/* ABOUT TITLE SPACING */
-.about h2 {
-    margin-bottom: 100px;
+.about > h2 {
+    margin-bottom: 50px;
 }
 
