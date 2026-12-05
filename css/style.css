@@ -959,11 +959,4 @@ html, body {
 }
 
 
-/* ABOUT SECTION ALIGNMENT */
-.about > .subtitle,
-.about > h2 {
-    margin-bottom: 20px;
-}
-.about-content {
-    text-align: center;
-}
+
