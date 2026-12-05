@@ -965,3 +965,10 @@ html, body {
 .about-content {
     text-align: center;
 }
+
+
+/* ABOUT TITLE SPACING */
+.about h2 {
+    margin-bottom: 50px;
+}
+
