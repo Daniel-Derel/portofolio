@@ -943,3 +943,17 @@ html, body {
     border-color: #c9a44c;
     box-shadow: 0 0 20px rgba(201, 164, 76, 0.2);
 }
+
+
+/* SCROLL REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
